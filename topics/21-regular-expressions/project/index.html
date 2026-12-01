@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shelf label inspector</title>
+  <link rel="stylesheet" href="../../../styles/project.css">
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <main class="project-card">
+    <h1>Shelf label inspector</h1>
+    <p>Make a tool for checking a batch of library shelf labels.</p>
+    <p>Use two uppercase letters, a dash, and three digits. Enter one label per line.</p>
+    <label for="labels">Shelf labels</label><textarea id="labels" rows="5">AB-007
+ab-007
+ZY-100</textarea>
+    <button id="inspect" type="button">Inspect labels</button>
+    <p id="totals" class="output" aria-live="polite">Waiting for labels.</p>
+    <ul id="results"></ul>
+  </main>
+</body>
+</html>

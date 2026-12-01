@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exhibit preview</title>
+  <link rel="stylesheet" href="../../../styles/project.css">
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <main class="project-card">
+    <h1>Exhibit preview</h1>
+    <p>Load a small exhibit catalog with fetch and show the selected exhibit.</p>
+    <label for="source">Data source</label>
+    <select id="source"><option value="./exhibit.json">Exhibit catalog</option><option value="./missing.json">Missing file</option></select>
+    <button id="preview" type="button">Load preview</button>
+    <p id="message" class="output" role="status">Select a source to preview an exhibit.</p>
+  </main>
+</body>
+</html>

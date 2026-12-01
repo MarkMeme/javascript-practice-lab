@@ -1,0 +1,28 @@
+// Curriculum order follows Elzero’s JavaScript Bootcamp lesson groups.
+export const folders = [
+  "01-introduction",
+  "02-variables",
+  "03-operators",
+  "04-numbers",
+  "05-strings",
+  "06-comparison-and-logic",
+  "07-conditions",
+  "08-switch",
+  "09-arrays",
+  "10-for-loops",
+  "11-while-loops",
+  "12-function-parameters",
+  "13-function-scope",
+  "14-higher-order-functions",
+  "15-objects",
+  "16-dom",
+  "17-browser-object-model",
+  "18-browser-storage",
+  "19-destructuring",
+  "20-map-and-set",
+  "21-regular-expressions",
+  "22-object-oriented-programming",
+  "23-dates-generators-modules",
+  "24-ajax-and-json",
+  "25-promises"
+];
